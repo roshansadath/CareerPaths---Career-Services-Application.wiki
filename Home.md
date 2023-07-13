@@ -6,15 +6,20 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 ## The Project Documents are organized as follows.
 
 ### The Product Backlog
-[Product Backlog.xlsx](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12024395/Product.Backlog.2.xlsx)
+[Product Backlog.xlsx](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034459/Product.Backlog.xlsx)
+
 
 ### The Sprint 1 Backlog
 [Sprint 1 Backlog.xlsx](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12024435/Sprint.1.Backlog.xlsx)
 
+
 ### The Minutes of the Meetings
+[Minutes_11_July.pdf](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034463/Minutes_11_July.pdf)
+[Minutes_08_July.pdf](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034464/Minutes_08_July.pdf)
 
 
 ### The README.md File for Sprint 1
+[README.md](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034466/README.md)
 
 
 ### The Backlog for Sprint 2
