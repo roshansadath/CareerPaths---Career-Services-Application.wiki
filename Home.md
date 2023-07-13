@@ -24,4 +24,4 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 
 ### The Backlog for Sprint 2
-[SPRINT 2 BACKLOG](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034805/CareerPaths.-.Project.Backlogs.xlsx)
+[SPRINT 2 BACKLOG](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034826/CareerPaths.-.Project.Backlogs.-.SPRINT.2.Backlog.pdf)
