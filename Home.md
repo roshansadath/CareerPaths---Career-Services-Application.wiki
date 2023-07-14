@@ -4,7 +4,7 @@
 
 The goal of the project is to carry out the project, whilst working as a Scrum Team.
 
-## The Teams availability was determined using a web-application **when2meet**
+### The Teams availability was determined using a web-application **when2meet**
 
 [Team Availability - SPRINT 1](https://www.when2meet.com/?20531413-xPAer)
 
