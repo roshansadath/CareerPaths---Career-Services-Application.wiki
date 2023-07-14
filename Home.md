@@ -3,6 +3,12 @@
 ### The aim of this project is to establish a career services platform that enables students (individuals seeking employment) to create and update their portfolios while allowing employers to post job opportunities.
 
 The goal of the project is to carry out the project, whilst working as a Scrum Team.
+
+## The Teams availability was determined using a web-application **when2meet**
+
+[Team Availability - SPRINT 1](https://www.when2meet.com/?20531413-xPAer)
+
+
 ## The Project Documents are organized as follows.
 
 ### The Product Backlog
