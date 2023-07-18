@@ -6,7 +6,7 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 ### The Team's availability was determined using a web-application **when2meet**
 
-[Team Availability - SPRINT 1](https://www.when2meet.com/?20531413-xPAer)
+[Team Availability](https://www.when2meet.com/?20531413-xPAer)
 
 
 ## The Project Documents are organized as follows.
