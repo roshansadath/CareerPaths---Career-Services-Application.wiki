@@ -11,12 +11,8 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 ## The Project Documents are organized as follows.
 
-### The Product Backlog
-[PRODUCT BACKLOG](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034459/Product.Backlog.xlsx)
-
-
-### The Sprint 1 Backlog
-[SPRINT 1 BACKLOG](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12024435/Sprint.1.Backlog.xlsx)
+### PRODUCT BACKLOG
+[PRODUCT BACKLOG](https://docs.google.com/spreadsheets/d/1-teW9XXEXCspAQshFo2_go4hQeKmnH-goqkSWcX9KXY/edit?usp=sharing)
 
 
 ### The Minutes of the Meetings
@@ -25,9 +21,9 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 [Minutes - 8th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034464/Minutes_08_July.pdf)
 
 
-### The README.md File for Sprint 1
+### The Project README.md
 [README.md](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034466/README.md)
 
 
-### The Backlog for Sprint 2
-[SPRINT 2 BACKLOG](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034826/CareerPaths.-.Project.Backlogs.-.SPRINT.2.Backlog.pdf)
+### SPRINT BACKLOGS
+[SPRINT 1, 2 and 3 BACKLOGS](https://docs.google.com/spreadsheets/d/1xCm0ls7l-K_XmbuRK5uguAr2vNIjDhm2rszQLqUZM70/edit?usp=sharing)
