@@ -16,6 +16,8 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 
 ### The Minutes of the Meetings
+[Minutes - 16th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12156235/Minutes_16_July.pdf)
+
 [Minutes - 11th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034463/Minutes_11_July.pdf)
 
 [Minutes - 8th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034464/Minutes_08_July.pdf)
@@ -27,3 +29,7 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 ### SPRINT BACKLOGS
 [SPRINT 1, 2 and 3 BACKLOGS](https://docs.google.com/spreadsheets/d/1xCm0ls7l-K_XmbuRK5uguAr2vNIjDhm2rszQLqUZM70/edit?usp=sharing)
+
+
+### TEST PLAN
+[SPRINT 2 Test Cases](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12156237/Sprint2_TestCases.pdf)
