@@ -16,6 +16,12 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 
 ### The Minutes of the Meetings
+[Minutes - 29th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12224543/Careerpaths_Sprint3_02_29-07.pdf)
+
+[Minutes 26th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12224545/Careerpaths_Sprint3_02_26July23.pdf)
+
+[Minutes 23rd July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12224546/CareerPaths_Sprint3_1_23-07.pdf)
+
 [Minutes - 16th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12156235/Minutes_16_July.pdf)
 
 [Minutes - 11th July](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12034463/Minutes_11_July.pdf)
