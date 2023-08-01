@@ -34,7 +34,7 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 
 ### SPRINT BACKLOGS
-[SPRINT 1, 2 and 3 BACKLOGS](https://docs.google.com/spreadsheets/d/1xCm0ls7l-K_XmbuRK5uguAr2vNIjDhm2rszQLqUZM70/edit?usp=sharing)
+[SPRINT 1, 2, 3 and 4 BACKLOGS](https://docs.google.com/spreadsheets/d/1xCm0ls7l-K_XmbuRK5uguAr2vNIjDhm2rszQLqUZM70/edit?usp=sharing)
 
 
 ### TEST PLAN
