@@ -38,4 +38,9 @@ The goal of the project is to carry out the project, whilst working as a Scrum T
 
 
 ### TEST PLAN
-[SPRINT 2 Test Cases](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12156237/Sprint2_TestCases.pdf)
+* Unit testing for our nodeJs components using jest
+* Integration testing on git server using yml script.
+* Acceptance testing for user stories implemented every sprint.
+
+### TEST DOCUMENTS
+[Acceptance Test Sprint2](https://github.com/roshansadath/CareerPaths-SOEN6011Summer2023/files/12156237/Sprint2_TestCases.pdf)
