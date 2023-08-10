@@ -4,6 +4,9 @@
 
 The goal of the project is to carry out the project, whilst working as a Scrum Team.
 
+### Final Team Presentation/Demo
+[CareerPaths - Demo](https://docs.google.com/presentation/d/1VIxIpMkAx1HR3txCRFqVOn_fTminoA50fimyGn4O8XU/edit?usp=sharing)
+
 ### The Team's availability was determined using a web-application **when2meet**
 
 [Team Availability](https://www.when2meet.com/?20531413-xPAer)
